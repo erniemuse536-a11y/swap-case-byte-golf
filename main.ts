@@ -1,1 +1,1 @@
-f=require('fs');f.writeSync(1,f.readFileSync(0).map(b=>(b|32)-97>>>0<26?b^32:b))
+f=require('fs');f.writeSync(1,f.readFileSync(0).map(b=>b^32*((b|32)-97>>>0<26)))
